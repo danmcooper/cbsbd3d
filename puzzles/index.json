@@ -1,6 +1,11 @@
 {
   "puzzles": [
     {
+      "date": "2026-12-25",
+      "id": "44e8ddc8e610",
+      "difficulty": "Medium"
+    },
+    {
       "date": "2026-12-24",
       "id": "026f0fd0ba81",
       "difficulty": "Medium"
